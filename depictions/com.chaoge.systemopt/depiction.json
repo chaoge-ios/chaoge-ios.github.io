@@ -1,0 +1,248 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#007AFF",
+  "tabs": [
+    {
+      "tabname": "介绍",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "系统优化"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "一个面板，集中管理系统行为。系统优化把主屏、锁屏、设置、通知、侧键、显示等分散的系统行为收进一个面板，按需逐项打开。各项开关的**默认值并不一致**：有的默认开启，有的（如下滑清除通知）默认关闭，请先在面板里确认状态再使用。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "主屏与锁屏"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "桌面长按菜单自定义"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "自定义桌面图标长按菜单的排序与隐藏，菜单里的系统项（如「编辑主屏幕」「移除 App」）同样在管理范围内；标题带数字的条目也能单独设置。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "双击桌面锁屏"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 在桌面空白处双击即可熄屏。\n- 亮着的锁屏、通知中心空白处双击，会发出熄屏请求。\n- 图标、小组件、Dock、密码页、通知卡片、控件上都不触发。\n- 它只负责熄屏，**不控制唤醒**。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "锁屏双击唤醒"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "锁屏上双击点亮屏幕，**只点亮、不解锁**；需要系统「轻点或轻扫唤醒」处于开启状态。它与双击锁屏互不影响，各自独立生效。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "隐藏负一屏编辑按钮"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "去掉负一屏上的编辑按钮。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "设置管理"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "设置标题管理"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 长按设置里的任意一行，就地改名或隐藏。\n- 「管理替换」「管理隐藏」里可以增删条目，也可以停用。\n- 可一键全部恢复。\n- 文本替换和隐藏可以分别关闭，互不牵连。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "隐藏设置搜索"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "去掉设置首页的搜索框，列表随之上移；只影响设置 App。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "隐藏设置滚动"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "隐藏设置列表右侧的滚动条。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "通知"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "下滑清除通知"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 亮屏状态下，在通知列表里用单指向下拖到最底部附近松手，触发一次系统清除。\n- 至少下移 120 点才进入判定，底部判定为最后 32 点。\n- 短下拉、未到底、回拉、多指、取消以及全天候显示都不会触发。\n- **默认关闭**；目前仅 iOS 17.3 已核系统映像，其他版本不执行。\n- 这项功能的长期可靠性仍在观察中。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "通知角标同步"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "清除通知后，应用图标角标会改成剩余的通知数。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "侧键与手电"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "侧键操作按钮"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "为「操作按钮」的单击、双击（0.32 秒内）与长按（约一秒）分别指定动作：系统默认、静音/铃声、相机、手电筒、语音备忘录、放大镜、翻译、识别音乐、家庭、睡眠模式、快捷指令、打开网址、打开应用、锁定屏幕、注销、重启用户空间、重启手机。\n\n三档都保持系统默认，或整体关闭时，行为与系统自带一致。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "手电自动熄灭"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "手电打开后到设定分钟数自动关闭，分钟数在设置行尾滚动选择。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "系统与显示"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "系统自动休眠"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 把屏幕压到全黑以省电：可按两级电量阈值自动触发，也可定时或手动立即休眠；控制中心有开关。\n- 结束休眠靠音量键连按或插电；电源键只会点亮锁屏。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "录屏自动勿扰"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "开始录屏时打开勿扰模式；停止录屏时只撤销自己打开的那一次。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "闹钟倒数时间"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "时钟的闹钟列表里显示「还有 X 小时 Y 分」，每 5 秒刷新一次；离开该页面后停止刷新。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "其他显示项"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 电池小组件显示百分比。\n- 控制中心亮度、音量滑条显示百分比。\n- 隐藏更新蓝点、隐藏测试黄点。\n- 隐藏 VPN 动画：通过不显示状态栏图标实现，开启后 VPN 期间状态栏也不显示 VPN 图标。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "使用条件与兼容范围"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **运行环境：**越狱环境下的 SpringBoard、设置 App 等系统进程。构建最低版本为 iOS 16.0，这不是对所有 iOS 16 及以后版本的兼容保证。\n- **当前验证范围：**实际设备为 iOS 17.3、RootHide；Rootless 仅完成构建，尚未进行真机验收。\n- **源上发布：**同时提供 roothide（`iphoneos-arm64e`）与 rootless（`iphoneos-arm64`）两个包。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "插件信息"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.19"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "chaoge"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包标识",
+          "text": "com.chaoge.systemopt"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "最低构建系统",
+          "text": "iOS 16.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "Tweaks"
+        }
+      ]
+    },
+    {
+      "tabname": "更新记录",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.19"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 开关「禁用设置搜索」更名为「隐藏设置搜索」，功能、键与默认值不变。\n- 包内新增网页与原生介绍（本页与「更新记录」页）。\n- 1.0.18 起已不再包含注销不锁屏、下载进度与自研后台模糊三项功能，旧设置入口已删除。",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
