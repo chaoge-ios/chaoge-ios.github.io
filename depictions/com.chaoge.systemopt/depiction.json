@@ -43,11 +43,11 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "锁屏双击唤醒"
+          "title": "双击锁屏唤醒"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "锁屏上双击点亮屏幕，**只点亮、不解锁**；需要系统「轻点或轻扫唤醒」处于开启状态。它与双击锁屏互不影响，各自独立生效。",
+          "markdown": "锁屏上双击点亮屏幕，**只点亮、不解锁**；需要系统「轻点或轻扫唤醒」处于开启状态。它与双击桌面锁屏互不影响，各自独立生效。",
           "useSpacing": true
         },
         {
@@ -205,7 +205,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.0.19"
+          "text": "1.0.20"
         },
         {
           "class": "DepictionTableTextView",
@@ -233,6 +233,18 @@
       "tabname": "更新记录",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.20"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 下滑清除通知成功后给一次轻触感反馈（系统触感 Light 档）；触感表示系统已接受这次清除请求，不代表逐条删除回执。\n- 开关「锁屏双击唤醒」更名为「双击锁屏唤醒」，功能、键与默认值不变。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.19"
